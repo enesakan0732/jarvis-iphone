@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050d1b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <title>J.A.R.V.I.S. | Mobile Interface</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">J</span><div><strong>J.A.R.V.I.S.</strong><small>PERSONAL AI SYSTEM</small></div></div>
+    <div class="status"><i class="status-dot"></i><span id="connectionLabel">MOBİL ARAYÜZ HAZIR</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> HOLOGRAPHIC CORE <span></span></div>
+      <div class="reactor-wrap" aria-label="Animasyonlu mavi enerji reaktörü">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div><div class="orbit orbit-four"></div>
+        <div class="ticks"></div>
+        <div class="core-halo"></div>
+        <div class="core"><div class="core-inner"><b>J</b><small>ONLINE</small></div></div>
+        <div class="scan"></div>
+      </div>
+      <h1>SİSTEMLER <span>HAZIR</span></h1>
+      <p class="subtitle">Size nasıl yardımcı olabilirim, efendim?</p>
+      <div class="time-row"><span id="clock">--:--:--</span><span class="separator">/</span><span id="date">--</span></div>
+    </section>
+
+    <section class="metrics">
+      <article class="metric"><div class="metric-head"><span>BAĞLANTI</span><span class="metric-icon">⌁</span></div><strong id="connectionMetric">BEKLEMEDE</strong><small>Windows JARVIS bağlantısı</small></article>
+      <article class="metric"><div class="metric-head"><span>SES SİSTEMİ</span><span class="metric-icon">◖</span></div><strong>HAZIR</strong><small>Tarayıcı izinlerine bağlı</small></article>
+      <article class="metric"><div class="metric-head"><span>GÜVENLİK</span><span class="metric-icon">◇</span></div><strong>YEREL MOD</strong><small>Sunucu bağlantısı kurulmadı</small></article>
+    </section>
+
+    <section class="assistant-panel">
+      <div class="panel-title"><div><span class="tiny-line"></span> <strong>JARVIS İLETİŞİM</strong></div><span class="panel-tag">KANAL 01</span></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message jarvis"><span class="speaker">J.A.R.V.I.S.</span><p>Hoş geldiniz efendim. Mobil arayüzüm hazır. Bilgisayar bağlantısı henüz kurulmadı.</p></div>
+      </div>
+      <form id="chatForm" class="chat-form">
+        <input id="messageInput" type="text" placeholder="JARVIS'e bir komut verin..." autocomplete="off">
+        <button class="send-button" type="submit" aria-label="Gönder">➤</button>
+      </form>
+      <div class="actions">
+        <button id="micButton" class="action-button" type="button"><span>◉</span> SESLİ KOMUT</button>
+        <button id="speakButton" class="action-button secondary" type="button"><span>♫</span> YANITI SESLENDİR</button>
+      </div>
+      <p id="notice" class="notice">Bilgi: Bu ilk sürüm arayüz prototipidir; bilgisayar komutları ve internet üzerinden senkronizasyon henüz etkin değildir.</p>
+    </section>
+  </main>
+  <footer><span>STARK-INSPIRED INTERFACE</span><span>BUILD 0.1 · MOBILE</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
